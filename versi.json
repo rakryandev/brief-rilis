@@ -1,7 +1,7 @@
 {
- "kode": 7,
- "versi": "1.6",
- "berkas": "brief-7.apk",
- "sha256": "a41d92562163244cb21283ac5b6211a947515ff22acd61e106e0828fe3b40d12",
- "catatan": "Kalau hari ini kosong, semua agenda di hari terdekat bergantian di widget."
+ "kode": 8,
+ "versi": "1.7",
+ "berkas": "brief-8.apk",
+ "sha256": "e260e542d2ea96d0e46d510b6db56203e8211c7662afa8b70a5ad09e4006a306",
+ "catatan": "Agenda yang punya jam tampil sebelum hari libur. Ketuk blok putih untuk pindah ke agenda berikutnya."
 }
