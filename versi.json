@@ -1,7 +1,7 @@
 {
- "kode": 5,
- "versi": "1.4",
- "berkas": "brief-5.apk",
- "sha256": "85292503d12dc10658e8e36574fd94272374f16b9437f046333c77a0c6325e17",
- "catatan": "Izin memasang aplikasi dihapus. Pembaruan diunduh lewat browser."
+ "kode": 6,
+ "versi": "1.5",
+ "berkas": "brief-6.apk",
+ "sha256": "d2f9922757541b92152d0973343af97b253392ec500facc48a9de62a6427f73e",
+ "catatan": "Rapat yang sudah ditolak tidak tampil lagi. Ketuk agenda di brief lengkap untuk membukanya di kalender."
 }
