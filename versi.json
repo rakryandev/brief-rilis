@@ -1,7 +1,7 @@
 {
- "kode": 6,
- "versi": "1.5",
- "berkas": "brief-6.apk",
- "sha256": "d2f9922757541b92152d0973343af97b253392ec500facc48a9de62a6427f73e",
- "catatan": "Rapat yang sudah ditolak tidak tampil lagi. Ketuk agenda di brief lengkap untuk membukanya di kalender."
+ "kode": 7,
+ "versi": "1.6",
+ "berkas": "brief-7.apk",
+ "sha256": "a41d92562163244cb21283ac5b6211a947515ff22acd61e106e0828fe3b40d12",
+ "catatan": "Kalau hari ini kosong, semua agenda di hari terdekat bergantian di widget."
 }
