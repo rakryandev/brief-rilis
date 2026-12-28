@@ -1,7 +1,7 @@
 {
- "kode": 8,
- "versi": "1.7",
- "berkas": "brief-8.apk",
- "sha256": "e260e542d2ea96d0e46d510b6db56203e8211c7662afa8b70a5ad09e4006a306",
- "catatan": "Agenda yang punya jam tampil sebelum hari libur. Ketuk blok putih untuk pindah ke agenda berikutnya."
+ "kode": 9,
+ "versi": "1.8",
+ "berkas": "brief-9.apk",
+ "sha256": "fc792f4c80ead7bdfdff204359e47ea8ca94736b12ea5efd0ac2a6550b7689fa",
+ "catatan": "Baru: catatan, dan widget Catatan untuk layar utama."
 }
