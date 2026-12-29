@@ -1,7 +1,7 @@
 {
- "kode": 11,
- "versi": "1.9.1",
- "berkas": "brief-11.apk",
- "sha256": "37caab070f5b3f332fdb94cfb7afd80f5282c91335eff95ccfdf1401ae977062",
- "catatan": "Menghubungkan Vision jadi gampang: ketuk Hubungkan, lalu Izinkan HP ini di browser. Tidak perlu menyalin kunci."
+ "kode": 12,
+ "versi": "1.10",
+ "berkas": "brief-12.apk",
+ "sha256": "cf4dfa8f4d2066121642f62d92de5122f4e62c0c6254033fb623d0a485775199",
+ "catatan": "Vision baru: kartu bergantian antar-outlet, daftar outlet jadi dropdown, dan posisi terhadap target dipisah dari naik turunnya."
 }
