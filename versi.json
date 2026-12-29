@@ -1,7 +1,7 @@
 {
- "kode": 9,
- "versi": "1.8",
- "berkas": "brief-9.apk",
- "sha256": "fc792f4c80ead7bdfdff204359e47ea8ca94736b12ea5efd0ac2a6550b7689fa",
- "catatan": "Baru: catatan, dan widget Catatan untuk layar utama."
+ "kode": 10,
+ "versi": "1.9",
+ "berkas": "brief-10.apk",
+ "sha256": "7ef2a986f9cc43d076f3b797ae13dbe9107dcdab9654e66df8534756c0a41eeb",
+ "catatan": "Widget baru Vision: pantau outlet yang perlu perhatian. Widget Brief dan Catatan kini bisa ditutup jadi satu baris."
 }
