@@ -1,7 +1,7 @@
 {
- "kode": 12,
- "versi": "1.10",
- "berkas": "brief-12.apk",
- "sha256": "cf4dfa8f4d2066121642f62d92de5122f4e62c0c6254033fb623d0a485775199",
- "catatan": "Vision baru: kartu bergantian antar-outlet, daftar outlet jadi dropdown, dan posisi terhadap target dipisah dari naik turunnya."
+ "kode": 13,
+ "versi": "1.11",
+ "berkas": "brief-13.apk",
+ "sha256": "876ede0255d5ae7642866cac8b4e93cf5b0ed01a2e3f129e76717bb4d8ab8cb8",
+ "catatan": "Vision: perkiraan akhir bulan lebih mudah dibaca, dan ketuk outlet untuk melihat rinciannya."
 }
