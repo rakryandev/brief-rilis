@@ -1,7 +1,7 @@
 {
- "kode": 10,
- "versi": "1.9",
- "berkas": "brief-10.apk",
- "sha256": "7ef2a986f9cc43d076f3b797ae13dbe9107dcdab9654e66df8534756c0a41eeb",
- "catatan": "Widget baru Vision: pantau outlet yang perlu perhatian. Widget Brief dan Catatan kini bisa ditutup jadi satu baris."
+ "kode": 11,
+ "versi": "1.9.1",
+ "berkas": "brief-11.apk",
+ "sha256": "37caab070f5b3f332fdb94cfb7afd80f5282c91335eff95ccfdf1401ae977062",
+ "catatan": "Menghubungkan Vision jadi gampang: ketuk Hubungkan, lalu Izinkan HP ini di browser. Tidak perlu menyalin kunci."
 }
