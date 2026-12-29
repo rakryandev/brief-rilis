@@ -1,7 +1,7 @@
 {
- "kode": 14,
- "versi": "1.12",
- "berkas": "brief-14.apk",
- "sha256": "c14aaa41fce989ed485a5031d9c09b39066504f8a5d5f8baf4ab4cc163ddf450",
- "catatan": "Catatan: ketuk isinya untuk bergeser ke catatan berikutnya. Isi dan urutannya bisa dipilih untuk tiap widget."
+ "kode": 15,
+ "versi": "1.13",
+ "berkas": "brief-15.apk",
+ "sha256": "52ea4391e04428a3ac610e87d47e67243c3b1767ee615a1d8fd1d899ab1eed2d",
+ "catatan": "Vision: omzet dibaca langsung dalam rupiah, dengan nama brand dan perbandingan bulan lalu. Ketuk ikon mata untuk melihat nominalnya."
 }
