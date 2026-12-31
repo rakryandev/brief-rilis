@@ -1,7 +1,7 @@
 {
- "kode": 17,
- "versi": "1.15",
- "berkas": "brief-17.apk",
- "sha256": "e9dd9b7153de2a941ad2e5bc8ac0d2052d13ac788146828b7b9fd9c2476587c8",
- "catatan": "Astronot: gerakannya lebih halus dan lebih cepat, dan ceritanya terus berputar sambil mengganti pengingat. Ketuk kotaknya untuk pengingat berikutnya."
+ "kode": 18,
+ "versi": "1.16",
+ "berkas": "brief-18.apk",
+ "sha256": "d74b8f348aa7b530c3d8210ebf6992e51e4c1c60871defbe0a86bf795967da2e",
+ "catatan": "Astronot: jogetnya lebih luwes, adegan tidur dihapus, dan pengingat berganti kira-kira tiap 15 detik."
 }
