@@ -1,7 +1,7 @@
 {
- "kode": 15,
- "versi": "1.13",
- "berkas": "brief-15.apk",
- "sha256": "52ea4391e04428a3ac610e87d47e67243c3b1767ee615a1d8fd1d899ab1eed2d",
- "catatan": "Vision: omzet dibaca langsung dalam rupiah, dengan nama brand dan perbandingan bulan lalu. Ketuk ikon mata untuk melihat nominalnya."
+ "kode": 16,
+ "versi": "1.14",
+ "berkas": "brief-16.apk",
+ "sha256": "c6128d3052e72025690b01480af569bb320e2ab183c30ab95d73aa32795e926c",
+ "catatan": "Pengingat: ada astronot yang terjebak di kotaknya. Teksnya lebih besar, dan didorong berganti saat widget dibuka atau diketuk. Bisa dimatikan di Atur isi brief."
 }
